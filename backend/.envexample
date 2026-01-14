@@ -1,0 +1,5 @@
+jwt_secret=832bc2c8d12ac9ca80dc3e93c45d1f29
+mongo_url=mongodb://localhost:27017/food_view
+imagekit_public_key=public_Iet/5anPka6Srs3KfjfvJT0cbOE=
+imagekit_private_key=private_wbPh4QXn77aGLP4vEk/GqPDRad0=
+imagekit_url_endpoint=https://ik.imagekit.io/yb64ulu4g
